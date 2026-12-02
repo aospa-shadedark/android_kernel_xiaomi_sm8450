@@ -18,6 +18,7 @@
 #include <stdbool.h>
 #include <string.h>
 #include <err.h>
+#include <openssl/opensslv.h>
 #include <openssl/bio.h>
 #include <openssl/pem.h>
 #include <openssl/err.h>
